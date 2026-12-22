@@ -23,7 +23,7 @@ Application Python de surveillance des véhicules et de reconnaissance des plaqu
 ```text
 VEHICLE_MONITORING_AND_LICENSE_PLATE_RECOGNITION_SYSTEM/
 ├── main.py
-├── licence_recognition.py
+├── license_recognition.py
 ├── database.py
 ├── database.sql
 ├── requirements.txt
@@ -50,7 +50,7 @@ python -m venv .venv
 
 ### 4. Vérifier le nom du module
 
-Si le fichier s’appelle `licence_recognition.py`, utiliser cette orthographe dans les imports de `main.py`.
+Si le fichier s’appelle `license_recognition.py`, utiliser cette orthographe dans les imports de `main.py`.
 
 ### 5. Lancer l’application
 
